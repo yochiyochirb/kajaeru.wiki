@@ -5,4 +5,4 @@
 * [スケジュール](http://github.com/yochiyochirb/kajaeru/wiki/schedule)
 
 # 議事録
-* [2014/08/11](http://github.com/yochiyochirb/kajaeru/wiki/meeting-at-mokumokukai-20140811)
+* [2014/08/11](http://github.com/yochiyochirb/kajaeru/wiki/meeting-at-mokumoku-20140811)
