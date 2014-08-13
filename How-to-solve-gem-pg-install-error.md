@@ -3,9 +3,10 @@ Gemfileにpgを書いた状態で、bundle install を実行した時にエラ�
 
 ### １：ローカルにpostgresqlがインストールされていない
 
-``` Gem::Ext::BuildError: ERROR: Failed to build gem native extension. ```
+``` 
+Gem::Ext::BuildError: ERROR: Failed to build gem native extension. 
 
-``` /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/ruby extconf.rb  
+/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/ruby extconf.rb  
 checking for pg_config... no
 No pg_config... trying anyway. If building fails, please try again with
 --with-pg-config=/path/to/pg_config
@@ -14,7 +15,8 @@ Can't find the 'libpq-fe.h header
 *** extconf.rb failed ***
 Could not create Makefile due to some reason, probably lack of necessary
 libraries and/or headers.  Check the mkmf.log file for more details.  You may
-need configuration options. ```
+need configuration options. 
+```
 
 **解決した方法**
 postgresqlをインストールする  
@@ -22,9 +24,10 @@ postgresqlをインストールする
 
 ### 2: ライブラリの一部が見つけられないって言われる件
 
-``` Gem::Ext::BuildError: ERROR: Failed to build gem native extension. ```
+``` 
+Gem::Ext::BuildError: ERROR: Failed to build gem native extension. 
 
-```/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/ruby extconf.rb
+/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/ruby extconf.rb
 checking for pg_config... yes
 Using config values from /usr/local/bin/pg_config
 checking for libpq-fe.h... yes
@@ -33,7 +36,8 @@ checking for pg_config_manual.h... yes
 checking for PQconnectdb() in -lpq... no
 checking for PQconnectdb() in -llibpq... no
 checking for PQconnectdb() in -lms/libpq... no
-Can't find the PostgreSQL client library (libpq)```
+Can't find the PostgreSQL client library (libpq)
+```
 
 
 **解決方法**
