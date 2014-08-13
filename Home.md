@@ -3,6 +3,7 @@
 
 # 開発
 * [スケジュール](http://github.com/yochiyochirb/kajaeru/wiki/schedule)
+* [開発ルール](http://github.com/yochiyochirb/kajaeru/wiki/how-to-develop-kajaeru)
 
 # 議事録
 * [創世記](http://github.com/yochiyochirb/kajaeru/wiki/first-impression)
