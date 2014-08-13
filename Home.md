@@ -9,3 +9,6 @@
 # 議事録
 * [創世記](http://github.com/yochiyochirb/kajaeru/wiki/first-impression)
 * [2014/08/11](http://github.com/yochiyochirb/kajaeru/wiki/meeting-at-mokumoku-20140811)
+
+# MCハマー（項目名あとで変えます）
+* [gem pgのインストールエラーの対処](https://github.com/yochiyochirb/kajaeru/wiki/How-to-solve-gem-pg-install-error)
