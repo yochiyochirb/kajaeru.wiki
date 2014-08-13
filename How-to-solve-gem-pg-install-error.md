@@ -48,7 +48,7 @@ brew install 時にrecomended された
 
 に従い、 bundle install時に
 
-> $ARCHFLAGS="-arch x86_64"  bundle update  
+> $ARCHFLAGS="-arch x86_64"  bundle install  
 
 を実行したら完了しました。
 
