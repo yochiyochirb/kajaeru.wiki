@@ -5,16 +5,16 @@ Gemfileにpgを書いた状態で、bundle install を実行した時にエラ�
 
 ` Gem::Ext::BuildError: ERROR: Failed to build gem native extension.`  
 
- `/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/ruby extconf.rb `  
- `checking for pg_config... no`  
- `No pg_config... trying anyway. If building fails, please try again with`  
-  `--with-pg-config=/path/to/pg_config`  
- `checking for libpq-fe.h... no`  
- `Can't find the 'libpq-fe.h header`  
- `*** extconf.rb failed ***`  
- `Could not create Makefile due to some reason, probably lack of necessary`  
- `libraries and/or headers.  Check the mkmf.log file for more details.  You may`  
- `need configuration options.`  
+```/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/ruby extconf.rb  
+checking for pg_config... no
+No pg_config... trying anyway. If building fails, please try again with
+--with-pg-config=/path/to/pg_config
+checking for libpq-fe.h... no
+Can't find the 'libpq-fe.h header
+*** extconf.rb failed ***
+Could not create Makefile due to some reason, probably lack of necessary
+libraries and/or headers.  Check the mkmf.log file for more details.  You may
+need configuration options.```
 
 **解決した方法**
 postgresqlをインストールする  
