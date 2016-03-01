@@ -28,8 +28,7 @@ cp config/database.yml.sample config/database.yml
 # config/database.yml を自分の環境にあわせて適宜修正する（基本的には何もしなくても動くはず）
 cp config/application.yml.sample config/application.yml
 
-bundle exec rake db:create
-bundle exec rake db:migrate
+bundle exec rake db:create db:migrate db:seed
 
 bundle exec rails runner lib/batch/insert_to_members_from_github_contributors.rb
 ```
