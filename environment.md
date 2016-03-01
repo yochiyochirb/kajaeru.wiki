@@ -29,8 +29,6 @@ cp config/database.yml.sample config/database.yml
 cp config/application.yml.sample config/application.yml
 
 bundle exec rake db:create db:migrate db:seed
-
-bundle exec rails runner lib/batch/insert_to_members_from_github_contributors.rb
 ```
 
 2.「事前準備」で取得した __Client ID__ と __Client Secret__ を`config/application.yml`に記載してください。`your_xxx` となっているところを、取得した値に置き換えるようになります。
