@@ -22,7 +22,7 @@ Kajaeruのログイン機能はGithub APIのOauthを利用するため、[こち
 git clone https://github.com/yochiyochirb/kajaeru.git
 cd kajaeru
 
-bundle install
+bundle install --without production
 
 cp config/database.yml.sample config/database.yml
 # config/database.yml を自分の環境にあわせて適宜修正する（基本的には何もしなくても動くはず）
