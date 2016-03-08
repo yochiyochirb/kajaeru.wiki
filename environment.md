@@ -28,7 +28,7 @@ cp config/database.yml.sample config/database.yml
 # config/database.yml を自分の環境にあわせて適宜修正する（基本的には何もしなくても動くはず）
 cp config/application.yml.sample config/application.yml
 
-bundle exec rake db:create db:migrate db:seed
+bin/rails db:create db:migrate db:seed
 ```
 
 2.「事前準備」で取得した __Client ID__ と __Client Secret__ を`config/application.yml`に記載してください。`your_xxx` となっているところを、取得した値に置き換えるようになります。
@@ -42,7 +42,7 @@ GITHUB_CLIENT_SECRET: 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb'  # Kajaeru用のClient S
 3.サーバを起動します。
 
 ```sh
-bundle exec rails server
+bin/rails server
 ```
 
 ### herokuへのデプロイ
