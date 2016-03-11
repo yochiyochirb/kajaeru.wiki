@@ -1,22 +1,5 @@
-## GitHub で行う準備
-
-Kajaeruのログイン機能はGithub APIのOauthを利用するため、[こちら](https://github.com/settings/applications)より、Developer applicationsに登録し、Kajaeruのための __Client ID__ と __Client Secret__ を取得してください。
-
-### 設定内容サンプル
-
-`localhost:3000`を環境に応じて変更してください。
-
-* Application name（任意）
-  * kajaeru
-* Homepage URL
-  * http://localhost:3000
-* Description
-  * ruby kaja投票アプリ
-* Authorization callback URL
-  * http://localhost:3000/auth/github/callback
-
-## 環境構築
-1.ローカルのターミナルで以下の操作を実行してください。
+## 開発環境構築
+ローカルのターミナルで以下の操作を実行してください。
 
 ```sh
 git clone https://github.com/yochiyochirb/kajaeru.git
@@ -31,25 +14,8 @@ cp config/application.yml.sample config/application.yml
 bin/rails db:create db:migrate db:seed
 ```
 
-2.「事前準備」で取得した __Client ID__ と __Client Secret__ を`config/application.yml`に記載してください。`your_xxx` となっているところを、取得した値に置き換えるようになります。
-
-```yml
-# examples
-GITHUB_CLIENT_ID: 'aaaaaaaaaaaaaaaaaaaaaa'               # Kajaeru用のClient IDを設定
-GITHUB_CLIENT_SECRET: 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb'  # Kajaeru用のClient Secretを設定
-```
-
-3.サーバを起動します。
+2.サーバを起動します。
 
 ```sh
 bin/rails server
-```
-
-### herokuへのデプロイ
-
-herokuへデプロイするためには、以下コマンドにより環境変数を設定する必要があります。
-
-```sh
-heroku config:set GITHUB_CLIENT_ID="XXXXXXXXX"         # Kajaeru用のClient IDを設定
-heroku config:set GITHUB_CLIENT_SECRET="XXXXXXXXXXXXX" # Kajaeru用のClient Secretを設定
 ```
