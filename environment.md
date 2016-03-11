@@ -9,7 +9,6 @@ bundle install --without production
 
 cp config/database.yml.sample config/database.yml
 # config/database.yml を自分の環境にあわせて適宜修正する（基本的には何もしなくても動くはず）
-cp config/application.yml.sample config/application.yml
 
 bin/rails db:create db:migrate db:seed
 ```
