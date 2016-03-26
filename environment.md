@@ -16,7 +16,7 @@ bin/rails db:create db:migrate db:seed
 テストが通ることを確認します。
 
 ```sh
-bin/rails cucumber
+bin/rails cucumber && bin/rake test
 ```
 
 サーバを起動して、Kajaeru のトップページが表示できることを確認します。
