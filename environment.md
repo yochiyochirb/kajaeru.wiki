@@ -13,8 +13,15 @@ cp config/database.yml.sample config/database.yml
 bin/rails db:create db:migrate db:seed
 ```
 
-2.サーバを起動します。
+2. テストが通ることを確認します。
+
+```sh
+bin/rails cucumber
+```
+
+3.サーバを起動して、Kajaeru のトップページが表示できることを確認します。
 
 ```sh
 bin/rails server
 ```
+
