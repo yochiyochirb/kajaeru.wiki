@@ -48,3 +48,9 @@ Kajaeru のように GitHub 上にプロジェクトがホスティングされ�
   Ruby
 
 workspace が無事作成されると、Cloud9 の IDE 画面が開きます。これで Ruby および Ruby and Rails の実行環境構築は完了です。
+
+⚠️ Railsアプリケーションを起動する場合は、通常「 `rails s` 」コマンドを使用しますが、ｃｏｌｕｄ９でサーバを起動する時は以下のコマンドで起動してください
+
+```
+$ rails s -p $PORT -b $IP
+```
